@@ -1,4 +1,4 @@
-"""# create class
+# create class
 class IOString():
 
     # constructor to set default value
@@ -40,7 +40,7 @@ def Create_obj():
 
 print('Calling Create_obj() function...')
 obj = Create_obj()
-print('Program End...')"""
+print('Program End...')
 
 
 # create a class
